@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph" app:startDestination="@id/songListFragment">
+
+    <fragment
+        android:id="@+id/songListFragment"
+        android:name="com.android.musicexplorer.BiisiListaFragmentti"
+        android:label="@string/songs" />
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.android.musicexplorer.SuosikitFragmentti"
+        android:label="@string/favorites" />
+
+    <fragment
+        android:id="@+id/statsFragment"
+        android:name="com.android.musicexplorer.ProfiiliFragmentti"
+        android:label="@string/profile" />
+    <fragment
+        android:id="@+id/videoPlayerFragment"
+        android:name="com.android.musicexplorer.VideoSoitinFragmentti"
+        android:label="Video Player">
+        <argument
+            android:name="videoUri"
+            app:argType="string"
+            app:nullable="false" />
+    </fragment>
+
+
+</navigation>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/stats_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/total_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Yhteistoistoaika: 0s"
+        android:textSize="18sp"
+        android:paddingBottom="16dp" />
+
+    <TextView
+        android:id="@+id/total_songs"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Biisejä: 0"
+        android:textSize="18sp"
+        android:paddingBottom="16dp" />
+
+    <TextView
+        android:id="@+id/total_played"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Toistot yhteensä: 0"
+        android:textSize="18sp"
+        android:paddingBottom="16dp" />
+
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Musiikki selain</string>
+    <string name="statistics">Tilastot</string>
+    <string name="delete">Poista</string>
+    <string name="favorite">Suosikki</string>
+    <string name="play">Toista</string>
+    <string name="enter_name">Syötä nimesi</string>
+    <string name="save">Tallenna</string>
+    <string name="total_time_format">Yhteensä kuunneltu: %1$d pv %2$d t %3$d min %4$d s</string>
+
+    <string name="total_songs_format">Biisejä yhteensä: %1$d</string>
+    <string name="total_played_format">Toistoja yhteensä: %1$d</string>
+    <string name="pause">Pysäytä</string>
+    <string name="songs">Biisit</string>
+    <string name="favorites">Suosikit</string>
+    <string name="profile">Profiili</string>
+
+</resources>
